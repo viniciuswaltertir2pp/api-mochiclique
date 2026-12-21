@@ -1,4 +1,4 @@
-const pool = require('../dataBase.js/conn')
+const pool = require('../dataBase/conn')
 
 async function testarBanco() {
     try {
